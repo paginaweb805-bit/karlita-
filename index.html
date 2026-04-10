@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Bolsas Style</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Bolsas Style</h1>
+  <p>Elegancia y estilo en cada bolsa</p>
+</header>
+
+<nav>
+  <a href="#">Inicio</a>
+  <a href="#">Productos</a>
+  <a href="#">Ofertas</a>
+  <a href="#">Contacto</a>
+</nav>
+
+<section class="hero">
+  <h1>Descubre tu estilo</h1>
+  <p>Las mejores bolsas modernas y elegantes</p>
+</section>
+
+<div class="container">
+
+  <h2>Productos Destacados</h2>
+  <div class="productos">
+    <div class="card">
+      <img src="https://via.placeholder.com/200" alt="">
+      <h3>Bolsa Casual</h3>
+      <p>$25</p>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/200" alt="">
+      <h3>Bolsa Elegante</h3>
+      <p>$40</p>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/200" alt="">
+      <h3>Bolsa Deportiva</h3>
+      <p>$30</p>
+    </div>
+  </div>
+
+  <!-- PERFIL -->
+  <div class="perfil">
+    <h2>Tu Perfil</h2>
+    <img id="preview" src="https://via.placeholder.com/120" alt="Foto de perfil">
+    
+    <br>
+    <input type="file" id="fotoInput" accept="image/*">
+    
+    <br>
+    <input type="text" id="apodo" placeholder="Ingresa tu apodo">
+    
+    <br>
+    <button onclick="guardarPerfil()">Guardar Perfil</button>
+
+    <p id="mensaje"></p>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Bolsas Style - Todos los derechos reservados</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
